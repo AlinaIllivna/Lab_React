@@ -1,0 +1,32 @@
+.navbar {
+  padding: 15px;
+  background-color: #f1d9c0; /* світло-бежевий */
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  border-bottom: 2px solid #e0c3a7;
+}
+
+.navbar-link {
+  color: #4e342e;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-link:hover {
+  text-decoration: underline;
+}
+
+.navbar-button {
+  background-color: #fff4e6;
+  color: #4e342e;
+  border: 1px solid #c7a17a;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.navbar-button:hover {
+  background-color: #f3e2d2;
+}
